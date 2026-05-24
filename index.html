@@ -313,7 +313,7 @@ function resetGame() {
   enemies = [];
   bullets = [];
   buildWalls();
-  player = new Tank(COLS / 2 * TILE + TILE / 2, (ROWS - 1) * TILE + TILE / 2, UP, '#4a4', true);
+  player = new Tank(COLS / 2 * TILE + TILE / 2, (ROWS - 2) * TILE + TILE / 2, UP, '#4a4', true);
   updateUI();
 }
 
@@ -330,7 +330,7 @@ function nextLevel() {
   bullets = [];
   buildWalls();
   player.x = COLS / 2 * TILE + TILE / 2;
-  player.y = (ROWS - 1) * TILE + TILE / 2;
+  player.y = (ROWS - 2) * TILE + TILE / 2;
   player.dir = UP;
   updateUI();
 }
@@ -430,7 +430,7 @@ function update() {
         }
         // Respawn player
         player.x = COLS / 2 * TILE + TILE / 2;
-        player.y = (ROWS - 1) * TILE + TILE / 2;
+        player.y = (ROWS - 2) * TILE + TILE / 2;
         player.dir = UP;
       }
     }
